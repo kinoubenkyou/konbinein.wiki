@@ -1,0 +1,10 @@
+- Order
+  - Product item
+    - Product shipping item
+      - Product shipping discount item
+      - Product shipping tax item
+    - Product discount item
+    - Product tax item
+  - Order shipping item
+    - Order shipping discount item
+    - Order shipping tax item
