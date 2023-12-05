@@ -1,0 +1,2 @@
+- subtotal = item total + sub-items' total (shipping item's total, discount item's total, etc.)
+- total = subtotal + tax item's total
