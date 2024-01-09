@@ -1,10 +1,7 @@
-- order
-  - product item
-    - product shipping item
-      - product shipping discount item
-      - product shipping tax item
-    - product discount item
-    - product tax item
-  - order shipping item
-    - order shipping discount item
-    - order shipping tax item
+order and product item
+
+- `order` has many `product_item`
+
+shipping item
+
+- shipping item calculated from order's address, product item's quantity and product item's
