@@ -1,7 +1,17 @@
-order and product item
+# order
 
 - `order` has many `product_item`
 
-shipping item
+# product item
 
-- shipping item calculated from order's address, product item's quantity and product item's
+- `product_item` has many `shipping_item`
+
+```python
+total = quantity * unit_price
+```
+
+# shipping item
+
+```python
+total = product_item.quantity * unit_fee + fixed_fee
+```
