@@ -21,7 +21,7 @@ total = product_total + shipping_total
 
 # shipping item
 
-- `shipping_item` has many `shipping_discount_item`
+- `shipping_item` has ??? `shipping_discount_item`
 
 ```python
 shipping_total = product_item.quantity * unit_fee + fixed_fee
@@ -32,7 +32,7 @@ total = shipping_total - discount_total
 # shipping discount item
 
 ```python
-discount_total = min(shipping_item.shipping_total * rate + fixed_amount, max_amount)
+discount_total = min(shipping_item.shipping_total * rate + fix_amount, max_amount)
 total = discount_total
 ```
 
