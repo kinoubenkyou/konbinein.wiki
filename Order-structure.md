@@ -16,7 +16,8 @@ total = product_total + shipping_total
 ```python
 product_total = quantity * unit_price
 shipping_total = sum(shipping_item.shipping_total)
-total = product_total + shipping_total
+discount_total = sum(product_discount_item.discount_total)
+total = product_total + shipping_total - discount_total
 ```
 
 # shipping item
