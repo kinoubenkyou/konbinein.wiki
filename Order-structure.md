@@ -7,7 +7,7 @@
 order_shipping_total = sum(order_shipping_item.shipping_total)
 product_total = sum(product_item.product_total)
 product_shipping_total = sum(product_item.shipping_total)
-total = product_total + shipping_total
+total = order_shipping_total + product_total + product_shipping_total
 ```
 
 # product item
