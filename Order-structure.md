@@ -15,17 +15,17 @@ total = order_shipping_total + product_total + product_shipping_total
 - `product_item` has many `product_shipping_item`
 
 ```python
-product_total = quantity * price
+item_total = quantity * price
 ```
 
 # order shipping item
 
 ```python
-shipping_total = count(product_item) * unit_fee + fixed_fee
+item_total = count(product_item) * unit_fee + fixed_fee
 ```
 
 # product shipping item
 
 ```python
-shipping_total = product_item.quantity * unit_fee + fixed_fee
+item_total = product_item.quantity * unit_fee + fixed_fee
 ```
