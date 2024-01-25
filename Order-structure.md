@@ -4,9 +4,9 @@
 - `order` has many `order_shipping_item`
 
 ```python
-order_shipping_total = sum(order_shipping_item.shipping_total)
-product_total = sum(product_item.product_total)
-product_shipping_total = sum(product_item.product_shipping_item.shipping_total)
+order_shipping_total = sum(order_shipping_item.item_total)
+product_total = sum(product_item.item_total)
+product_shipping_total = sum(product_item.product_shipping_item.item_total)
 total = order_shipping_total + product_total + product_shipping_total
 ```
 
